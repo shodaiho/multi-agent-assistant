@@ -1,0 +1,18 @@
+{
+  "name": "multi-agent-assistant",
+  "version": "1.0.0",
+  "description": "OpenClaw Multi-Agent Super Assistant",
+  "type": "module",
+  "scripts": {
+    "start": "openclaw start",
+    "dev": "openclaw dev",
+    "build": "openclaw build",
+    "test": "vitest"
+  },
+  "dependencies": {
+    "openclaw": "^2026.3.0"
+  },
+  "devDependencies": {
+    "vitest": "^1.0.0"
+  }
+}
